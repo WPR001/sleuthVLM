@@ -414,6 +414,17 @@ table.results tr.sep td { border-top: 2px solid var(--line); }
 table.results td.na { color: #9aa4af; }
 table.results b { font-weight: 800; }
 table.results u { text-underline-offset: 3px; }
+/* Two-level header: group labels above the column names, question counts below them */
+table.results thead tr.groups th { border-bottom: 0; padding-bottom: 0; }
+table.results thead tr.groups th span {
+  display: block;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #c9d1da;
+  font-size: 0.82rem;
+  color: var(--ink-2);
+}
+table.results thead tr.cols th { vertical-align: top; }
+table.results thead th small { display: block; font-size: 0.74rem; font-weight: 500; color: var(--ink-2); }
 .d-open, .d-closed { font-size: 0.78em; font-weight: 600; }
 .d-open { color: var(--open); }
 .d-closed { color: var(--closed); }
